@@ -17,7 +17,7 @@
 ## 🛠️ Installation
 
 ```bash
-git clone [https://github.com/YourName/TriModal-msiFlow.git](https://github.com/YourName/TriModal-msiFlow.git)
+git clone [https://github.com/SunRuiyang-zjcc/TriModal-msiFlow.git](https://github.com/SunRuiyang-zjcc/TriModal-msiFlow.git)
 cd TriModal-msiFlow
 conda env create -f environment.yml
 conda activate trimodal_msiflow_env
