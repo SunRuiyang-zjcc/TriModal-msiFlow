@@ -1,0 +1,20 @@
+name: trimodal_msiflow_env
+channels:
+  - conda-forge
+  - pytorch
+  - defaults
+dependencies:
+  - python=3.9
+  - scanpy
+  - anndata
+  - squidpy             # 核心空间组学分析库
+  - opencv              # 核心图像配准库
+  - scikit-image
+  - pandas
+  - numpy
+  - matplotlib
+  - pytorch
+  - pip:
+    - cellpose          # 深度学习细胞分割
+    - stardist          # 针对密集小目标(细菌)的分割
+    - pyimzml
